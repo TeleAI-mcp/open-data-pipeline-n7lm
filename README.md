@@ -1,2 +1,3 @@
-# open-data-pipeline-n7lm
-Automated issue comment bot repository
+# Open Data Pipeline N7Lm
+
+Automated issue comment bot repository.
